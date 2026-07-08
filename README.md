@@ -30,6 +30,9 @@ E-Commerce-web-application/
 │── script.js
 │── README.md
 ```
+## 🌐 Live Demo
+
+👉 https://marvelous-pegasus-3802fb.netlify.app/
 
 ## ▶️ How to Run
 
